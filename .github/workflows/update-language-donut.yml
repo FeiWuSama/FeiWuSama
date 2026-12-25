@@ -2,3 +2,5 @@
   uses: actions/checkout@v7
   with:
     repository: KrelinnBios/GitHubProfileLanguageDonut
+- permissions:
+    contents: write
