@@ -6,6 +6,10 @@
 
 ##  个人 GitHub 日常贡献
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FeiWuSama&layout=compact&langs_count=8" alt="Top Languages" />
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FeiWuSama/FeiWuSama/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FeiWuSama/FeiWuSama/output/github-snake.svg">
