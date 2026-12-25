@@ -1,7 +1,8 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:4facfe,100:00f2fe&amp;height=200&amp;section=header&amp;text=FeiWuSama&amp;fontSize=70&amp;fontAlignY=40&amp;desc=Java%20/%20Golang%20Developer&amp;descAlignY=60&amp;descSize=20&amp;animation=fadeIn" alt="Header Banner" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=4FACFE&center=true&vCenter=true&width=550&lines=你好%2C+我是+FeiWuSama;Java+%2F+Go+后端学习者;Hutool+开源贡献者" alt="Typing SVG" />
 </p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=4FACFE&center=true&vCenter=true&width=550&lines=你好%2C+我是+FeiWuSama;Java+%2F+Go+后端学习者;Hutool+开源贡献者" alt="Typing SVG" />
 
 ##  个人 GitHub 日常贡献
 
