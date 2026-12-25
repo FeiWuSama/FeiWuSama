@@ -11,6 +11,10 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FeiWuSama/FeiWuSama/output/github-snake.svg">
   <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/FeiWuSama/FeiWuSama/output/github-snake.svg">
 </picture>
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/FeiWuSama/FeiWuSama/main/language-donut.svg" alt="Language Donut" />
+</p>
 </div>
 
 ---
