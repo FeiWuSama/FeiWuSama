@@ -2,9 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:4facfe,100:00f2fe&amp;height=200&amp;section=header&amp;text=FeiWuSama&amp;fontSize=70&amp;fontAlignY=40&amp;desc=Java%20/%20Golang%20Developer&amp;descAlignY=60&amp;descSize=20&amp;animation=fadeIn" alt="Header Banner" />
 </p>
 
-# 👨‍💻 你好，我是 FeiWuSama
-
- 一位专注于 Java & Golang 的编程学习者，参与过国内知名Java工具库 [Hutool](https://github.com/chinabugotech/hutool) 的pr贡献
+ 我是一位专注于 Java & Golang 的编程学习者，参与过国内知名Java工具库 [Hutool](https://github.com/chinabugotech/hutool) 的pr贡献
 
 ---
 
