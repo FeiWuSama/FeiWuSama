@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=FeiWuSama&fontSize=70&fontAlignY=40&desc=Java%20%26%20Golang%20Developer&descAlignY=60&descSize=20&animation=fadeIn" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=200&amp;section=header&amp;text=FeiWuSama&amp;fontSize=70&amp;fontAlignY=40&amp;desc=Java%20/%20Golang%20Developer&amp;descAlignY=60&amp;descSize=20&amp;animation=fadeIn" alt="Header Banner" />
 </p>
 
 # 👨‍💻 你好，我是 FeiWuSama
