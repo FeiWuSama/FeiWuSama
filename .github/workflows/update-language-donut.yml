@@ -1,0 +1,4 @@
+- name: Check out language donut action
+  uses: actions/checkout@v7
+  with:
+    repository: KrelinnBios/GitHubProfileLanguageDonut
