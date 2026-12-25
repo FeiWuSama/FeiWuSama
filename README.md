@@ -1,10 +1,6 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:4facfe,100:00f2fe&amp;height=140&amp;section=header&amp;text=FeiWuSama&amp;fontSize=52&amp;fontAlignY=42&amp;animation=fadeIn" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:4facfe,100:00f2fe&amp;height=200&amp;section=header&amp;text=FeiWuSama&amp;fontSize=70&amp;fontAlignY=40&amp;desc=Java%20/%20Golang%20Developer&amp;descAlignY=60&amp;descSize=20&amp;animation=fadeIn" alt="Header Banner" />
 </p>
-
- 专注于 Java / Go 的后端学习者，曾向国内知名 Java 工具库 [Hutool](https://github.com/chinabugotech/hutool) 提交过 PR。
-
----
 
 ##  个人 GitHub 日常贡献
 
