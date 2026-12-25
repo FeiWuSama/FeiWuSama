@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:4facfe,100:00f2fe&amp;height=200&amp;section=header&amp;text=FeiWuSama&amp;fontSize=70&amp;fontAlignY=40&amp;desc=Java%20/%20Golang%20Developer&amp;descAlignY=60&amp;descSize=20&amp;animation=fadeIn" alt="Header Banner" />
   <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=3000&amp;pause=800&amp;color=4FACFE&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Hi,+I'm+FeiWuSama; A Java+/+Golang+Developer;Hutool+PR+Contributor&v=5" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=3000&amp;pause=800&amp;color=4FACFE&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Hi,+I'm+FeiWuSama; A+Java+/+Golang+Developer;Hutool+PR+Contributor&v=5" alt="Typing SVG"/>
 </p>
 </p>
 
