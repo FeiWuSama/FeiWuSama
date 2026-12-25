@@ -12,11 +12,6 @@
   <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/FeiWuSama/FeiWuSama/output/github-snake.svg">
 </picture>
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/FeiWuSama/FeiWuSama/main/metrics.plugin.languages.svg" alt="Language Statistics" />
-</p>
-</div>
-
 ---
 
 ## 个人项目展示
