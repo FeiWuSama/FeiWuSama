@@ -9,16 +9,11 @@
 <div align="center">
   <h3>最常用的语言</h3>
 
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=FeiWuSama&layout=pie&langs_count=6&size_weight=0.5&count_weight=0.5&locale=cn&theme=github_dark&hide_border=true&hide_title=true"
-    />
-    <img
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=FeiWuSama&layout=pie&langs_count=6&size_weight=0.5&count_weight=0.5&locale=cn&theme=default&hide_border=true&hide_title=true"
-      alt="FeiWuSama 的常用语言饼图"
-    />
-  </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FeiWuSama/FeiWuSama/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FeiWuSama/FeiWuSama/output/github-snake.svg">
+  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/FeiWuSama/FeiWuSama/output/github-snake.svg">
+</picture>
 </div>
 
 ---
