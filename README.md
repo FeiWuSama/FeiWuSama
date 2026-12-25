@@ -4,10 +4,7 @@
 
 ---
 
-##  个人 GitHub 数据分析
-
-<div align="center">
-  <h3>最常用的语言</h3>
+##  个人 GitHub 日常贡献
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FeiWuSama/FeiWuSama/output/github-snake-dark.svg">
