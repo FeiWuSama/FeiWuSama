@@ -13,7 +13,7 @@
 </picture>
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/FeiWuSama/FeiWuSama/main/language-donut.svg" alt="Language Donut" />
+  <img src="https://raw.githubusercontent.com/FeiWuSama/FeiWuSama/main/metrics.plugin.languages.svg" alt="Language Statistics" />
 </p>
 </div>
 
